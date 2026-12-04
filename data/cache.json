@@ -14,21 +14,21 @@
  "prs": [
   {
    "created": "2026-11-25",
-   "merged": "",
+   "merged": "2026-12-03",
    "number": 73,
    "org": "fireform-core",
    "repo": "fireform-core/fireform-frontend",
-   "state": "open",
+   "state": "merged",
    "title": "feat(i18n): support multiple languages (English and Spanish) across UI",
    "url": "https://github.com/fireform-core/fireform-frontend/pull/73"
   },
   {
    "created": "2026-11-25",
-   "merged": "",
+   "merged": "2026-12-03",
    "number": 773,
    "org": "fireform-core",
    "repo": "fireform-core/fireform-backend",
-   "state": "open",
+   "state": "merged",
    "title": "feat(i18n): support multiple languages (English and Spanish) in form filler",
    "url": "https://github.com/fireform-core/fireform-backend/pull/773"
   },
@@ -270,7 +270,7 @@
   ]
  },
  "stats": {
-  "contrib_total": 184,
+  "contrib_total": 189,
   "last_push": "2026-11-25",
   "primary_lang": "Python",
   "repos": 22

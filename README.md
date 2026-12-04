@@ -4,11 +4,11 @@
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=1bd95f06ef"><img alt="ALI USMAN — CS & AI @ Plaksha  ·  Agentic AI, RAG & Robotics MCP" src="assets/hero-light.svg?v=1bd95f06ef" width="880"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=7243d6628c"><img alt="ALI USMAN — CS & AI @ Plaksha  ·  Agentic AI, RAG & Robotics MCP" src="assets/hero-light.svg?v=7243d6628c" width="880"></picture>
 
 </div>
 
-I build autonomous agentic workflows, RAG systems, and robot control interfaces where failure is silent and correctness matters. Lately that has mostly meant fixing upstream production code: **17 pull requests** across **5 organisations** — **10 merged upstream**, 7 in review.
+I build autonomous agentic workflows, RAG systems, and robot control interfaces where failure is silent and correctness matters. Lately that has mostly meant fixing upstream production code: **17 pull requests** across **5 organisations** — **12 merged upstream**, 5 in review.
 
 Where a metric appears below, it was measured and verified in that project's codebase.
 
@@ -18,7 +18,7 @@ Where a metric appears below, it was measured and verified in that project's cod
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg?v=1bd95f06ef"><img alt="Open source contributions: 17 pull requests across 5 organisations, 10 merged" src="assets/oss-light.svg?v=1bd95f06ef" width="880"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg?v=7243d6628c"><img alt="Open source contributions: 17 pull requests across 5 organisations, 12 merged" src="assets/oss-light.svg?v=7243d6628c" width="880"></picture>
 
 </div>
 
@@ -28,30 +28,29 @@ Where a metric appears below, it was measured and verified in that project's cod
 
 **Merged upstream**
 
+- [`fireform-core/fireform-frontend#73`](https://github.com/fireform-core/fireform-frontend/pull/73) — feat(i18n): support multiple languages (English and Spanish) across UI _(merged 2026-12-03)_
+- [`fireform-core/fireform-backend#773`](https://github.com/fireform-core/fireform-backend/pull/773) — feat(i18n): support multiple languages (English and Spanish) in form filler _(merged 2026-12-03)_
 - [`robotmcp/ros-mcp-server#402`](https://github.com/robotmcp/ros-mcp-server/pull/402) — feat: add background ROS topic subscriptions _(merged 2026-11-18)_
 - [`robotmcp/ros-mcp-server#398`](https://github.com/robotmcp/ros-mcp-server/pull/398) — Fix/use millisecond ping timeout on macOS _(merged 2026-11-18)_
 - [`fireform-core/fireform-frontend#60`](https://github.com/fireform-core/fireform-frontend/pull/60) — feat: add periodic report generation interface _(merged 2026-11-07)_
-- [`fireform-core/fireform-backend#737`](https://github.com/fireform-core/fireform-backend/pull/737) — feat: implement periodic report generation API (#557) _(merged 2026-11-07)_
-- [`omegaup/omegaup#10268`](https://github.com/omegaup/omegaup/pull/10268) — feat: improve empty course content state with centered Add content button _(merged 2026-10-20)_
-- …and 5 more merged upstream
+- …and 7 more merged upstream
 
 </td>
 <td width="50%" valign="top">
 
 **In review now**
 
-- [`fireform-core/fireform-frontend#73`](https://github.com/fireform-core/fireform-frontend/pull/73) — feat(i18n): support multiple languages (English and Spanish) across UI _(opened 2026-11-25)_
-- [`fireform-core/fireform-backend#773`](https://github.com/fireform-core/fireform-backend/pull/773) — feat(i18n): support multiple languages (English and Spanish) in form filler _(opened 2026-11-25)_
 - [`robotmcp/ros-mcp-server#407`](https://github.com/robotmcp/ros-mcp-server/pull/407) — fix(compatibility): verify services for parameters and actions across ROS versions (#196) _(opened 2026-11-20)_
 - [`robotmcp/ros-mcp-server#404`](https://github.com/robotmcp/ros-mcp-server/pull/404) — fix: prevent rosapi_node crash on ROS 2 in get_node_details (#273) _(opened 2026-11-06)_
 - [`robotmcp/ros-mcp-server#399`](https://github.com/robotmcp/ros-mcp-server/pull/399) — Fix concurrent action result correlation _(opened 2026-10-17)_
-- …and 2 more open
+- [`aiondemand/aiondemand#266`](https://github.com/aiondemand/aiondemand/pull/266) — test: execute tagged notebook examples in CI _(opened 2026-10-11)_
+- [`sktime/sktime#11441`](https://github.com/sktime/sktime/pull/11441) — DOC link Windows PyCharm setup guide _(opened 2026-10-11)_
 
 </td>
 </tr>
 </table>
 
-**Currently** — in [`fireform-core/fireform-backend`](https://github.com/fireform-core/fireform-backend): [`#773`](https://github.com/fireform-core/fireform-backend/pull/773) feat(i18n): support multiple languages (English and Spanish) in form filler, opened 2026-11-25.
+**Currently** — in [`fireform-core/fireform-backend`](https://github.com/fireform-core/fireform-backend): [`#773`](https://github.com/fireform-core/fireform-backend/pull/773) feat(i18n): support multiple languages (English and Spanish) in form filler, merged 2026-12-03.
 
 ---
 
@@ -60,9 +59,9 @@ Where a metric appears below, it was measured and verified in that project's cod
 <div align="center">
 
 <table>
-<tr><td width="50%" valign="top"><a href="https://github.com/Aliussman/pulsenote"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-pulsenote-dark.svg?v=1bd95f06ef"><img alt="pulsenote — SOAP eval. citation-grounded clinical SOAP note generator with evaluation harness" src="assets/tile-pulsenote-light.svg?v=1bd95f06ef" width="428"></picture></a></td><td width="50%" valign="top"><a href="https://github.com/robotmcp/ros-mcp-server"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-ros-mcp-dark.svg?v=1bd95f06ef"><img alt="ros-mcp-server — ROS 2 MCP. background topic subscriptions, async buffering & ROS 2 crash fixes" src="assets/tile-ros-mcp-light.svg?v=1bd95f06ef" width="428"></picture></a></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/Aliussman/pharma-market-intelligence-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-pharma-dark.svg?v=1bd95f06ef"><img alt="pharma-market-intelligence — SEC RAG. autonomous agent workflow analyzing pharma earnings & 10-K filings" src="assets/tile-pharma-light.svg?v=1bd95f06ef" width="428"></picture></a></td><td width="50%" valign="top"><a href="https://github.com/Aliussman/accessgrid-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-accessgrid-dark.svg?v=1bd95f06ef"><img alt="accessgrid-ai — TWIN GIS. scenario-based urban accessibility digital twin for hospital-access loss" src="assets/tile-accessgrid-light.svg?v=1bd95f06ef" width="428"></picture></a></td></tr>
-<tr><td width="50%" valign="top"><a href="https://plaksha-wayfinder.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-wayfinder-dark.svg?v=1bd95f06ef"><img alt="plaksha-wayfinder — LIVE campus. QR-based campus indoor navigation platform live on Vercel" src="assets/tile-wayfinder-light.svg?v=1bd95f06ef" width="428"></picture></a></td><td width="50%"></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Aliussman/pulsenote"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-pulsenote-dark.svg?v=7243d6628c"><img alt="pulsenote — SOAP eval. citation-grounded clinical SOAP note generator with evaluation harness" src="assets/tile-pulsenote-light.svg?v=7243d6628c" width="428"></picture></a></td><td width="50%" valign="top"><a href="https://github.com/robotmcp/ros-mcp-server"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-ros-mcp-dark.svg?v=7243d6628c"><img alt="ros-mcp-server — ROS 2 MCP. background topic subscriptions, async buffering & ROS 2 crash fixes" src="assets/tile-ros-mcp-light.svg?v=7243d6628c" width="428"></picture></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Aliussman/pharma-market-intelligence-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-pharma-dark.svg?v=7243d6628c"><img alt="pharma-market-intelligence — SEC RAG. autonomous agent workflow analyzing pharma earnings & 10-K filings" src="assets/tile-pharma-light.svg?v=7243d6628c" width="428"></picture></a></td><td width="50%" valign="top"><a href="https://github.com/Aliussman/accessgrid-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-accessgrid-dark.svg?v=7243d6628c"><img alt="accessgrid-ai — TWIN GIS. scenario-based urban accessibility digital twin for hospital-access loss" src="assets/tile-accessgrid-light.svg?v=7243d6628c" width="428"></picture></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://plaksha-wayfinder.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-wayfinder-dark.svg?v=7243d6628c"><img alt="plaksha-wayfinder — LIVE campus. QR-based campus indoor navigation platform live on Vercel" src="assets/tile-wayfinder-light.svg?v=7243d6628c" width="428"></picture></a></td><td width="50%"></td></tr>
 </table>
 
 </div>
@@ -78,7 +77,7 @@ Where a metric appears below, it was measured and verified in that project's cod
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capability-dark.svg?v=1bd95f06ef"><img alt="Capability matrix" src="assets/capability-light.svg?v=1bd95f06ef" width="880"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capability-dark.svg?v=7243d6628c"><img alt="Capability matrix" src="assets/capability-light.svg?v=7243d6628c" width="880"></picture>
 
 </div>
 
@@ -98,4 +97,4 @@ Where a metric appears below, it was measured and verified in that project's cod
 
 [Email](mailto:aliusmanmuhammad186@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ali-usman-muhammad/) · India
 
-<sub>Contribution counts, panels and the lists above are rebuilt from the GitHub API every six hours. Output last changed 2026-12-03.</sub>
+<sub>Contribution counts, panels and the lists above are rebuilt from the GitHub API every six hours. Output last changed 2026-12-04.</sub>
