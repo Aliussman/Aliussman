@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=bcb6183baa"><img alt="ALI USMAN — CS & AI @ Plaksha  ·  Agentic AI, RAG & Robotics MCP" src="assets/hero-light.svg?v=bcb6183baa" width="880"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=f13815bd9b"><img alt="ALI USMAN — CS & AI @ Plaksha  ·  Agentic AI, RAG & Robotics MCP" src="assets/hero-light.svg?v=f13815bd9b" width="880"></picture>
 
 </div>
 
@@ -18,7 +18,7 @@ Where a metric appears below, it was measured and verified in that project's cod
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg?v=bcb6183baa"><img alt="Open source contributions: 17 pull requests across 5 organisations, 12 merged" src="assets/oss-light.svg?v=bcb6183baa" width="880"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg?v=f13815bd9b"><img alt="Open source contributions: 17 pull requests across 5 organisations, 12 merged" src="assets/oss-light.svg?v=f13815bd9b" width="880"></picture>
 
 </div>
 
@@ -59,9 +59,9 @@ Where a metric appears below, it was measured and verified in that project's cod
 <div align="center">
 
 <table>
-<tr><td width="50%" valign="top"><a href="https://github.com/Aliussman/pulsenote"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-pulsenote-dark.svg?v=bcb6183baa"><img alt="pulsenote — SOAP eval. citation-grounded clinical SOAP note generator with evaluation harness" src="assets/tile-pulsenote-light.svg?v=bcb6183baa" width="428"></picture></a></td><td width="50%" valign="top"><a href="https://github.com/robotmcp/ros-mcp-server"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-ros-mcp-dark.svg?v=bcb6183baa"><img alt="ros-mcp-server — ROS 2 MCP. background topic subscriptions, async buffering & ROS 2 crash fixes" src="assets/tile-ros-mcp-light.svg?v=bcb6183baa" width="428"></picture></a></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/Aliussman/pharma-market-intelligence-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-pharma-dark.svg?v=bcb6183baa"><img alt="pharma-market-intelligence — SEC RAG. autonomous agent workflow analyzing pharma earnings & 10-K filings" src="assets/tile-pharma-light.svg?v=bcb6183baa" width="428"></picture></a></td><td width="50%" valign="top"><a href="https://github.com/Aliussman/accessgrid-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-accessgrid-dark.svg?v=bcb6183baa"><img alt="accessgrid-ai — TWIN GIS. scenario-based urban accessibility digital twin for hospital-access loss" src="assets/tile-accessgrid-light.svg?v=bcb6183baa" width="428"></picture></a></td></tr>
-<tr><td width="50%" valign="top"><a href="https://plaksha-wayfinder.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-wayfinder-dark.svg?v=bcb6183baa"><img alt="plaksha-wayfinder — LIVE campus. QR-based campus indoor navigation platform live on Vercel" src="assets/tile-wayfinder-light.svg?v=bcb6183baa" width="428"></picture></a></td><td width="50%"></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Aliussman/pulsenote"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-pulsenote-dark.svg?v=f13815bd9b"><img alt="pulsenote — SOAP eval. citation-grounded clinical SOAP note generator with evaluation harness" src="assets/tile-pulsenote-light.svg?v=f13815bd9b" width="428"></picture></a></td><td width="50%" valign="top"><a href="https://github.com/robotmcp/ros-mcp-server"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-ros-mcp-dark.svg?v=f13815bd9b"><img alt="ros-mcp-server — ROS 2 MCP. background topic subscriptions, async buffering & ROS 2 crash fixes" src="assets/tile-ros-mcp-light.svg?v=f13815bd9b" width="428"></picture></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Aliussman/pharma-market-intelligence-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-pharma-dark.svg?v=f13815bd9b"><img alt="pharma-market-intelligence — SEC RAG. autonomous agent workflow analyzing pharma earnings & 10-K filings" src="assets/tile-pharma-light.svg?v=f13815bd9b" width="428"></picture></a></td><td width="50%" valign="top"><a href="https://github.com/Aliussman/accessgrid-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-accessgrid-dark.svg?v=f13815bd9b"><img alt="accessgrid-ai — TWIN GIS. scenario-based urban accessibility digital twin for hospital-access loss" src="assets/tile-accessgrid-light.svg?v=f13815bd9b" width="428"></picture></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://plaksha-wayfinder.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-wayfinder-dark.svg?v=f13815bd9b"><img alt="plaksha-wayfinder — LIVE campus. QR-based campus indoor navigation platform live on Vercel" src="assets/tile-wayfinder-light.svg?v=f13815bd9b" width="428"></picture></a></td><td width="50%"></td></tr>
 </table>
 
 </div>
@@ -77,7 +77,7 @@ Where a metric appears below, it was measured and verified in that project's cod
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capability-dark.svg?v=bcb6183baa"><img alt="Capability matrix" src="assets/capability-light.svg?v=bcb6183baa" width="880"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capability-dark.svg?v=f13815bd9b"><img alt="Capability matrix" src="assets/capability-light.svg?v=f13815bd9b" width="880"></picture>
 
 </div>
 
@@ -97,4 +97,4 @@ Where a metric appears below, it was measured and verified in that project's cod
 
 [Email](mailto:aliusmanmuhammad186@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ali-usman-muhammad/) · India
 
-<sub>Contribution counts, panels and the lists above are rebuilt from the GitHub API every six hours. Output last changed 2026-12-07.</sub>
+<sub>Contribution counts, panels and the lists above are rebuilt from the GitHub API every six hours. Output last changed 2026-12-08.</sub>
