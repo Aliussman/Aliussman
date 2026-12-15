@@ -13,6 +13,16 @@
  },
  "prs": [
   {
+   "created": "2026-12-14",
+   "merged": "",
+   "number": 72,
+   "org": "edulinq",
+   "repo": "edulinq/quiz-composer",
+   "state": "open",
+   "title": "Add CLI quiz field overrides",
+   "url": "https://github.com/edulinq/quiz-composer/pull/72"
+  },
+  {
    "created": "2026-11-25",
    "merged": "2026-12-03",
    "number": 73,
@@ -270,9 +280,9 @@
   ]
  },
  "stats": {
-  "contrib_total": 205,
+  "contrib_total": 208,
   "last_push": "2026-11-25",
   "primary_lang": "Python",
-  "repos": 22
+  "repos": 23
  }
 }
