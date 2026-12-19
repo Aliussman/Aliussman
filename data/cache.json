@@ -13,6 +13,16 @@
  },
  "prs": [
   {
+   "created": "2026-12-19",
+   "merged": "",
+   "number": 25,
+   "org": "Firelink-Reboot-The-Earth-UN-Project",
+   "repo": "Firelink-Reboot-The-Earth-UN-Project/firelink",
+   "state": "open",
+   "title": "Add deterministic SMS command router (#20)",
+   "url": "https://github.com/Firelink-Reboot-The-Earth-UN-Project/firelink/pull/25"
+  },
+  {
    "created": "2026-12-14",
    "merged": "",
    "number": 72,
@@ -280,7 +290,7 @@
   ]
  },
  "stats": {
-  "contrib_total": 229,
+  "contrib_total": 231,
   "last_push": "2026-11-25",
   "primary_lang": "Python",
   "repos": 24
