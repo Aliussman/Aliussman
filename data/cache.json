@@ -15,6 +15,36 @@
   {
    "created": "2026-12-26",
    "merged": "",
+   "number": 122,
+   "org": "fireform-core",
+   "repo": "fireform-core/fireform-frontend",
+   "state": "open",
+   "title": "feat(templates): add import/export UI for portable template bundles",
+   "url": "https://github.com/fireform-core/fireform-frontend/pull/122"
+  },
+  {
+   "created": "2026-12-26",
+   "merged": "",
+   "number": 840,
+   "org": "fireform-core",
+   "repo": "fireform-core/fireform-backend",
+   "state": "open",
+   "title": "feat(templates): add portable ZIP import/export endpoints",
+   "url": "https://github.com/fireform-core/fireform-backend/pull/840"
+  },
+  {
+   "created": "2026-12-26",
+   "merged": "",
+   "number": 839,
+   "org": "fireform-core",
+   "repo": "fireform-core/fireform-backend",
+   "state": "open",
+   "title": "feat(docker): replace bundled Ollama with llama.cpp in dev compose",
+   "url": "https://github.com/fireform-core/fireform-backend/pull/839"
+  },
+  {
+   "created": "2026-12-26",
+   "merged": "",
    "number": 27,
    "org": "Firelink-Reboot-The-Earth-UN-Project",
    "repo": "Firelink-Reboot-The-Earth-UN-Project/firelink",
@@ -300,7 +330,7 @@
   ]
  },
  "stats": {
-  "contrib_total": 249,
+  "contrib_total": 253,
   "last_push": "2026-11-25",
   "primary_lang": "Python",
   "repos": 24
