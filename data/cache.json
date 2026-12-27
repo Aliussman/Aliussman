@@ -6,11 +6,7 @@
   "Python": 556657,
   "TypeScript": 332581
  },
- "last": {
-  "at": "2026-11-25T19:07:03Z",
-  "message": "",
-  "repo": "Aliussman/fireform-frontend"
- },
+ "last": null,
  "prs": [
   {
    "created": "2026-12-26",
@@ -330,8 +326,8 @@
   ]
  },
  "stats": {
-  "contrib_total": 254,
-  "last_push": "2026-11-25",
+  "contrib_total": 255,
+  "last_push": "unknown",
   "primary_lang": "Python",
   "repos": 24
  }
