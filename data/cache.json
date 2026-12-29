@@ -14,21 +14,21 @@
  "prs": [
   {
    "created": "2026-12-26",
-   "merged": "",
+   "merged": "2026-12-29",
    "number": 122,
    "org": "fireform-core",
    "repo": "fireform-core/fireform-frontend",
-   "state": "open",
+   "state": "merged",
    "title": "feat(templates): add import/export UI for portable template bundles",
    "url": "https://github.com/fireform-core/fireform-frontend/pull/122"
   },
   {
    "created": "2026-12-26",
-   "merged": "",
+   "merged": "2026-12-29",
    "number": 840,
    "org": "fireform-core",
    "repo": "fireform-core/fireform-backend",
-   "state": "open",
+   "state": "merged",
    "title": "feat(templates): add portable ZIP import/export endpoints",
    "url": "https://github.com/fireform-core/fireform-backend/pull/840"
   },
@@ -39,7 +39,7 @@
    "org": "fireform-core",
    "repo": "fireform-core/fireform-backend",
    "state": "open",
-   "title": "feat(docker): replace bundled Ollama with llama.cpp in dev compose",
+   "title": "feat(docker): replace bundled Ollama with llama.cpp in dev and prod compose",
    "url": "https://github.com/fireform-core/fireform-backend/pull/839"
   },
   {
@@ -330,7 +330,7 @@
   ]
  },
  "stats": {
-  "contrib_total": 258,
+  "contrib_total": 262,
   "last_push": "2026-12-26",
   "primary_lang": "Python",
   "repos": 25
