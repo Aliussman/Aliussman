@@ -13,6 +13,16 @@
  },
  "prs": [
   {
+   "created": "2026-12-30",
+   "merged": "",
+   "number": 131,
+   "org": "fireform-core",
+   "repo": "fireform-core/fireform-frontend",
+   "state": "open",
+   "title": "feat(llm): remove Ollama runtime fallback and default to llama.cpp",
+   "url": "https://github.com/fireform-core/fireform-frontend/pull/131"
+  },
+  {
    "created": "2026-12-26",
    "merged": "2026-12-29",
    "number": 122,
@@ -330,7 +340,7 @@
   ]
  },
  "stats": {
-  "contrib_total": 263,
+  "contrib_total": 265,
   "last_push": "2026-12-26",
   "primary_lang": "Python",
   "repos": 25
